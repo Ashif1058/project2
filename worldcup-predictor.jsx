@@ -330,7 +330,7 @@ Key group stage notes:
 
 Give a 3-paragraph expert tactical and statistical analysis of why these results make sense given current squad quality, league performances, and recent international form. Reference specific player quality (Mbappe, Bellingham, Vinicius, Messi etc) and why the champion was favored. Be specific and insightful. Keep each paragraph under 4 sentences.`;
 
-      const response = await fetch("https://api.anthropic.com/v1/messages", {
+      const response = await fetch(, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
